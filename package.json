@@ -1,0 +1,15 @@
+{
+  "name": "memory-game-api",
+  "version": "1.0.0",
+  "description": "Memory game with local API server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Mikolaj Konieczny",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {}
+}

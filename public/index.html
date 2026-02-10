@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="body">
+    <h1>Gra Memory</h1>
+    <section id="board">
+
+    </section>
+    <section id="score">
+        <span id="moves">ruchy: 0</span>
+        <span id="time">czas: 0s</span>
+    </section>
+    <section id="scoretable">
+        <h1>Tabela Wyników</h1>
+    </section>
+    <section id="scoresave">
+        <h1>Wygrałeś</h1>
+        <p>imię:</p>
+        <input type="text" id="nickname" />
+        <br>
+        <button id="send">zatwierdź</button>
+        <div id="loader">Wysyłanie...</div>
+        <div id="error">Błąd połączenia z serwerem.</div>
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

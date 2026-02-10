@@ -1,0 +1,131 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card {
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    margin: 10px;
+    overflow: hidden;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cardspan {
+    color: white;
+    font-weight: bolder;
+    font-size: 90px;
+    display: none;
+    width: 100px;
+    height: 100px;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    width: auto;
+}
+
+.userscore {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 480px;
+    margin: 5px auto;
+}
+
+.scoreElement {
+    width: 33%;
+    text-align: center;
+}
+
+#score,
+#scoretable,
+h1 {
+    width: 480px;
+    margin: 10px auto;
+}
+
+#moves,
+#time {
+    display: inline-block;
+    width: 48%;
+}
+
+#moves {
+    text-align: left;
+}
+
+#time {
+    text-align: right;
+}
+
+#bt1 {
+    display: none;
+}
+
+#scoresave {
+    width: 480px;
+    background: rgba(74, 74, 74, 0.8);
+    text-align: center;
+    position: absolute;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 20px;
+    display: none;
+    border-radius: 10px;
+    color: white;
+}
+
+#loader {
+    display: none;
+    text-align: center;
+    margin-top: 10px;
+}
+
+#error {
+    display: none;
+    color: red;
+    text-align: center;
+    margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+    .card {
+        width: 20vw;
+        height: 20vw;
+    }
+
+    .cardspan {
+        font-size: 2rem;
+    }
+
+    .row,
+    #score,
+    #scoretable,
+    h1,
+    #scoresave,
+    .userscore {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    #scoresave {
+        top: 50px;
+        padding: 10px;
+    }
+}
